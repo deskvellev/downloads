@@ -3,6 +3,7 @@ Files for the Deskvelle videos about Windows 11. Every video has its own page; o
 
 | Files | Video |
 |---|---|
+| [Miso the Desktop Cat](https://github.com/deskvellev/downloads/releases/tag/desktop-cat) | Desktop Pet for Windows 11 - A Free Cat That Walks on Your Windows |
 | [One Click Desk](https://github.com/deskvellev/downloads/releases/tag/one-click-desk) | [Open Multiple Apps at Once on Windows 11 - PowerToys Workspaces](https://www.youtube.com/watch?v=GFesVA3_y5k) |
 | [Deskvelle Menu Studio](https://github.com/deskvellev/downloads/releases/tag/menu-studio) | [Remove Show More Options and Customize the Windows 11 Right-Click Menu](https://www.youtube.com/watch?v=o_UqEf3qXdg) |
 | [Deskvelle Sunday](https://github.com/deskvellev/downloads/releases/tag/sunday) | [Windows 11 Dock and Top Bar with Seelen UI (Free)](https://www.youtube.com/watch?v=B6G11TzJ2Mo) |
