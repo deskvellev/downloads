@@ -5,6 +5,7 @@ Files for the Deskvelle videos about Windows 11. Every video has its own page; o
 |---|---|
 | [Deskvelle Menu Studio](https://github.com/deskvellev/downloads/releases/tag/menu-studio) | Fix the Windows 11 Right-Click Menu |
 | [Deskvelle Sunday](https://github.com/deskvellev/downloads/releases/tag/sunday) | Give Windows 11 a Dock and a Top Bar |
+| [PC Weather](https://github.com/deskvellev/downloads/releases/tag/pc-weather) | Your PC Makes the Weather on Your Desktop |
 | [Glass Colors](https://github.com/deskvellev/downloads/releases/tag/glass-colors) | All of Windows 11 Turns to Glass and Takes Your Wallpaper Color |
 
 ## Terms
