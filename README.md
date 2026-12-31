@@ -3,6 +3,7 @@ Files for the Deskvelle videos about Windows 11. Every video has its own page; o
 
 | Files | Video |
 |---|---|
+| [One Click Desk](https://github.com/deskvellev/downloads/releases/tag/one-click-desk) | Open All Your Apps in Place With One Click |
 | [Deskvelle Menu Studio](https://github.com/deskvellev/downloads/releases/tag/menu-studio) | Fix the Windows 11 Right-Click Menu |
 | [Deskvelle Sunday](https://github.com/deskvellev/downloads/releases/tag/sunday) | Give Windows 11 a Dock and a Top Bar |
 | [Deskvelle Moods](https://github.com/deskvellev/downloads/releases/tag/moods) | Give Windows 11 a Work, Play and Night Button |
