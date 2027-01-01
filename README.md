@@ -3,6 +3,7 @@ Files for the Deskvelle videos about Windows 11. Every video has its own page; o
 
 | Files | Video |
 |---|---|
+| [Island Wallpaper](https://github.com/deskvellev/downloads/releases/tag/island-wallpaper) | Get a Dynamic Island on Windows 11 - Free, with Music, Files and Timer |
 | [Koi Pond](https://github.com/deskvellev/downloads/releases/tag/koi-pond) | Interactive Live Wallpaper for Windows 11 - Koi That Follow Your Mouse |
 | [Self-Arranging Windows](https://github.com/deskvellev/downloads/releases/tag/self-arranging-windows) | GlazeWM Setup for Windows 11 - Windows That Arrange Themselves |
 | [Living Cursors](https://github.com/deskvellev/downloads/releases/tag/living-cursors) | How to Get a Custom Cursor in Windows 11 - 3 Animated Sets, No App |
