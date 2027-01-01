@@ -3,16 +3,16 @@ Files for the Deskvelle videos about Windows 11. Every video has its own page; o
 
 | Files | Video |
 |---|---|
-| [Toy Folders](https://github.com/deskvellev/downloads/releases/tag/toy-folders) | Custom Folder Icons for Windows 11 - 16 Free 3D Icons, No App |
-| [Island Wallpaper](https://github.com/deskvellev/downloads/releases/tag/island-wallpaper) | Get a Dynamic Island on Windows 11 - Free, with Music, Files and Timer |
-| [Koi Pond](https://github.com/deskvellev/downloads/releases/tag/koi-pond) | Interactive Live Wallpaper for Windows 11 - Koi That Follow Your Mouse |
-| [Self-Arranging Windows](https://github.com/deskvellev/downloads/releases/tag/self-arranging-windows) | GlazeWM Setup for Windows 11 - Windows That Arrange Themselves |
+| [Toy Folders](https://github.com/deskvellev/downloads/releases/tag/toy-folders) | [Custom Folder Icons for Windows 11 - 16 Free 3D Icons, No App](https://www.youtube.com/watch?v=szWKFWzAL5M) |
+| [Island Wallpaper](https://github.com/deskvellev/downloads/releases/tag/island-wallpaper) | [Get a Dynamic Island on Windows 11 - Free, with Music, Files and Timer](https://www.youtube.com/watch?v=SwzY6_OlNUY) |
+| [Koi Pond](https://github.com/deskvellev/downloads/releases/tag/koi-pond) | [Interactive Live Wallpaper for Windows 11 - Koi That Follow Your Mouse](https://www.youtube.com/watch?v=RjPIMfccoE4) |
+| [Self-Arranging Windows](https://github.com/deskvellev/downloads/releases/tag/self-arranging-windows) | [GlazeWM Setup for Windows 11 - Windows That Arrange Themselves](https://www.youtube.com/watch?v=ePPa-CKPUiM) |
 | [Living Cursors](https://github.com/deskvellev/downloads/releases/tag/living-cursors) | [How to Get a Custom Cursor in Windows 11 - 3 Animated Sets, No App](https://www.youtube.com/watch?v=yI_C09RALYA) |
 | [Living Terminal](https://github.com/deskvellev/downloads/releases/tag/living-terminal) | [How to Customize Windows Terminal - 4 Living Themes, Nothing to Install](https://www.youtube.com/watch?v=W4Elhw6kjVQ) |
 | [Miso the Desktop Cat](https://github.com/deskvellev/downloads/releases/tag/desktop-cat) | [Desktop Pet for Windows 11 - A Free Cat That Walks on Your Windows](https://www.youtube.com/watch?v=_WGP-ud4MZs) |
-| [One Click Desk](https://github.com/deskvellev/downloads/releases/tag/one-click-desk) | [Open Multiple Apps at Once on Windows 11 - PowerToys Workspaces](https://www.youtube.com/watch?v=GFesVA3_y5k) |
+| [One Click Desk](https://github.com/deskvellev/downloads/releases/tag/one-click-desk) | [Open Multiple Apps at Once on Windows 11 - PowerToys Workspaces](https://www.youtube.com/watch?v=-c9BGX9IGiI) |
 | [Deskvelle Menu Studio](https://github.com/deskvellev/downloads/releases/tag/menu-studio) | [Remove Show More Options and Customize the Windows 11 Right-Click Menu](https://www.youtube.com/watch?v=o_UqEf3qXdg) |
-| [Deskvelle Sunday](https://github.com/deskvellev/downloads/releases/tag/sunday) | [Windows 11 Dock and Top Bar with Seelen UI (Free)](https://www.youtube.com/watch?v=B6G11TzJ2Mo) |
+| [Deskvelle Sunday](https://github.com/deskvellev/downloads/releases/tag/sunday) | [Windows 11 Dock and Top Bar with Seelen UI (Free)](https://www.youtube.com/watch?v=nzUoqWrl9Jw) |
 | [Deskvelle Moods](https://github.com/deskvellev/downloads/releases/tag/moods) | [Rainmeter Windows 11 Setup - One Click for Work, Play and Night](https://www.youtube.com/watch?v=bX0miFJQfoE) |
 | [Time Machine](https://github.com/deskvellev/downloads/releases/tag/time-machine) | [Make Windows 11 Look Like Windows 98, XP and 7](https://www.youtube.com/watch?v=aLhaCTJ6bKQ) |
 | [PC Weather](https://github.com/deskvellev/downloads/releases/tag/pc-weather) | [Live Wallpaper for Windows 11 Where Your PC Makes the Weather](https://www.youtube.com/watch?v=l1-HYnbPUps) |
