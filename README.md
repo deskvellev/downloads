@@ -3,10 +3,10 @@ Files for the Deskvelle videos about Windows 11. Every video has its own page; o
 
 | Files | Video |
 |---|---|
-| [Toy Shelf](https://github.com/deskvellev/downloads/releases/tag/toy-shelf) | Cute Desktop Widgets for Windows 11 - Toys That React to Your PC |
-| [Paper Box](https://github.com/deskvellev/downloads/releases/tag/paper-box) | 3D Wallpaper for Windows 11 - A Box You Can Look Into |
-| [Hot Corners](https://github.com/deskvellev/downloads/releases/tag/hot-corners) | Hot Corners for Windows 11 - Turn Your Screen Corners Into Buttons |
-| [Four Rooms](https://github.com/deskvellev/downloads/releases/tag/four-rooms) | Multiple Desktops on Windows 11 - Four Rooms, One PC |
+| [Toy Shelf](https://github.com/deskvellev/downloads/releases/tag/toy-shelf) | [Cute Desktop Widgets for Windows 11 - Toys That React to Your PC](https://www.youtube.com/watch?v=L75iesRF_Q0) |
+| [Paper Box](https://github.com/deskvellev/downloads/releases/tag/paper-box) | [3D Wallpaper for Windows 11 - A Box You Can Look Into](https://www.youtube.com/watch?v=rCbuRQVNqsQ) |
+| [Hot Corners](https://github.com/deskvellev/downloads/releases/tag/hot-corners) | [Hot Corners for Windows 11 - Turn Your Screen Corners Into Buttons](https://www.youtube.com/watch?v=CiA6mEfRTL4) |
+| [Four Rooms](https://github.com/deskvellev/downloads/releases/tag/four-rooms) | [Multiple Desktops on Windows 11 - Four Rooms, One PC](https://www.youtube.com/watch?v=eMk2jJ-dTnY) |
 | [Magic Lamp Wallpaper](https://github.com/deskvellev/downloads/releases/tag/magic-lamp) | [Window Animations for Windows 11 - The Genie Effect and 3D Alt Tab](https://www.youtube.com/watch?v=XnoDqw3DOvQ) |
 | [Mountain Clock](https://github.com/deskvellev/downloads/releases/tag/mountain-clock) | [Depth Effect Clock for Windows 11 - The Time Hides Behind the Mountain](https://www.youtube.com/watch?v=4wLCrob0uYw) |
 | [Search Looks](https://github.com/deskvellev/downloads/releases/tag/search-looks) | [Spotlight Search for Windows 11 - Open Anything With Two Keys](https://www.youtube.com/watch?v=u5UXjrJ0hvQ) |
