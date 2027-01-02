@@ -3,7 +3,7 @@ Files for the Deskvelle videos about Windows 11. Every video has its own page; o
 
 | Files | Video |
 |---|---|
-| [Magic Lamp Wallpaper](https://github.com/deskvellev/downloads/releases/tag/magic-lamp) | Window Animations for Windows 11 - The Genie Effect and 3D Alt Tab |
+| [Magic Lamp Wallpaper](https://github.com/deskvellev/downloads/releases/tag/magic-lamp) | [Window Animations for Windows 11 - The Genie Effect and 3D Alt Tab](https://www.youtube.com/watch?v=XnoDqw3DOvQ) |
 | [Mountain Clock](https://github.com/deskvellev/downloads/releases/tag/mountain-clock) | [Depth Effect Clock for Windows 11 - The Time Hides Behind the Mountain](https://www.youtube.com/watch?v=4wLCrob0uYw) |
 | [Search Looks](https://github.com/deskvellev/downloads/releases/tag/search-looks) | [Spotlight Search for Windows 11 - Open Anything With Two Keys](https://www.youtube.com/watch?v=u5UXjrJ0hvQ) |
 | [Lighthouse](https://github.com/deskvellev/downloads/releases/tag/lighthouse-wallpaper) | [Dynamic Wallpaper for Windows 11 That Follows the Real Sunset](https://www.youtube.com/watch?v=X71zFtFSIQo) |
