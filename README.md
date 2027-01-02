@@ -3,6 +3,7 @@ Files for the Deskvelle videos about Windows 11. Every video has its own page; o
 
 | Files | Video |
 |---|---|
+| [Lighthouse](https://github.com/deskvellev/downloads/releases/tag/lighthouse-wallpaper) | Dynamic Wallpaper for Windows 11 That Follows the Real Sunset |
 | [Shelf Taskbar](https://github.com/deskvellev/downloads/releases/tag/shelf-taskbar) | Transparent Taskbar for Windows 11 - Your Icons Stand on a Shelf |
 | [Toy Folders](https://github.com/deskvellev/downloads/releases/tag/toy-folders) | [Custom Folder Icons for Windows 11 - 16 Free 3D Icons, No App](https://www.youtube.com/watch?v=szWKFWzAL5M) |
 | [Island Wallpaper](https://github.com/deskvellev/downloads/releases/tag/island-wallpaper) | [Get a Dynamic Island on Windows 11 - Free, with Music, Files and Timer](https://www.youtube.com/watch?v=SwzY6_OlNUY) |
